@@ -47,3 +47,9 @@ The download is about 2.8 MB. Each run checks all four files against their SHA-2
 - Event Horizon Telescope Collaboration (2021), *First M87 Event Horizon Telescope Results. VII. Polarization of the Ring*. The observational context and linear-polarization calibration. [Paper VII](https://doi.org/10.3847/2041-8213/abe71d)
 - Event Horizon Telescope Collaboration (2023), *First M87 Event Horizon Telescope Results. IX. Detection of Near-horizon Circular Polarization*. The publication accompanying Scientific Release 2. [Paper IX](https://doi.org/10.3847/2041-8213/acff70)
 - Roelofs et al. (2023), *Polarimetric Geometric Modeling for mm-VLBI Observations of Black Holes*. The angular-mode convention and a published April 11 comparison. [Article](https://doi.org/10.3847/2041-8213/acff6f)
+
+## Software license
+
+The repository owner's original software and documentation are licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE). Use of that material outside the permitted purposes requires separate permission from the owner.
+
+The Event Horizon Telescope visibility measurements retain the release's ODC-PDDL 1.0 public-domain dedication.
